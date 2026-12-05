@@ -1,0 +1,20 @@
+{
+  "name": "saigame",
+  "interface": {
+    "displayName": "SaiGame"
+  },
+  "plugins": [
+    {
+      "name": "ss-go-lua",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ss-go-lua"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

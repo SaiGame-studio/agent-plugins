@@ -1,0 +1,17 @@
+{
+  "name": "ss-go-lua",
+  "version": "1.1.2",
+  "description": "Write and review Lua 5.1 scripts for the SaiGame server runtime.",
+  "author": {
+    "name": "SaiGame Studio"
+  },
+  "license": "MIT",
+  "displayName": "ss-go Lua",
+  "repository": "https://github.com/SaiGame-studio/agent-plugins",
+  "keywords": [
+    "lua",
+    "saigame",
+    "game-server",
+    "ss-go"
+  ]
+}

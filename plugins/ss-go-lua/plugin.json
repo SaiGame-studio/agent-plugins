@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ss-go-lua",
+  "version": "1.1.2",
+  "description": "Write and review Lua 5.1 scripts for the SaiGame server runtime.",
+  "author": {
+    "name": "SaiGame Studio"
+  },
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ss-go Lua",
+        "shortDescription": "Write and review game Lua",
+        "longDescription": "Generate, review, and debug Lua 5.1 game scripts using the ss-go runtime contract, game APIs, and return schemas.",
+        "developerName": "SaiGame Studio",
+        "category": "Developer Tools",
+        "defaultPrompt": [
+          "Review my Lua script against the ss-go game API contract."
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}
