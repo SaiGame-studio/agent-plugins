@@ -92,6 +92,8 @@ Concrete fields for every table or list result are defined in `RETURN_SCHEMAS.md
 | `game.get_item_defs_by_ids(ids)` | `SSItemDefinition[], err` | Fetches multiple item definitions by UUID array — single DB query. |
 | `game.get_item_defs_by_codes(codes)` | `SSItemDefinition[], err` | Fetches multiple item definitions by code array — single DB query. |
 | `game.get_item_instance_by_id(id)` | `SSInventoryItem, err` | Fetches a player inventory item instance by UUID. |
+| `game.get_item_quantity_by_code(code)` | `number, err` | Total quantity the player owns of an item code, summed over all stacks. `0` when none; `err` when the code does not exist. |
+| `game.get_item_instances_by_code(code)` | `SSInventoryItem[], err` | All of the player's stacks of an item code, oldest first. Empty list when none; `err` when the code does not exist. |
 | `game.update_item_private_properties(item_id, version, props)` | `err` | Merges private properties. The `level` key is reserved. |
 | `game.get_container_def_by_id(id)` | `SSItemContainerDefinition, err` | Fetches an item container definition by UUID. |
 | `game.get_container_by_id(id)` | `SSItemContainer, err` | Fetches a player container by UUID. |

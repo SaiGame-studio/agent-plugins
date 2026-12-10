@@ -353,6 +353,18 @@ function SSGameAPI.get_item_defs_by_codes(codes) end
 ---@return LuaError err
 function SSGameAPI.get_item_instance_by_id(id) end
 
+---Total quantity the authenticated player owns of an item code, summed over all stacks (0 when none).
+---@param code string
+---@return number|nil quantity
+---@return LuaError err
+function SSGameAPI.get_item_quantity_by_code(code) end
+
+---All of the authenticated player's stacks of an item code, oldest first (empty list when none).
+---@param code string
+---@return SSInventoryItem[]|nil items
+---@return LuaError err
+function SSGameAPI.get_item_instances_by_code(code) end
+
 ---Merge private properties into an inventory item. The level key is reserved.
 ---@param item_id UUID
 ---@param version integer

@@ -19,6 +19,8 @@ This reference defines the Lua table fields returned by the ss-go runtime. Field
 | `game.get_item_def_by_id`, `game.get_item_def_by_code` | `SSItemDefinition` |
 | `game.get_item_defs_by_ids`, `game.get_item_defs_by_codes` | `SSItemDefinition[]` |
 | `game.get_item_instance_by_id`, `game.get_equipped_in_slot` | `SSInventoryItem` |
+| `game.get_item_instances_by_code` | `SSInventoryItem[]` |
+| `game.get_item_quantity_by_code` | `number` |
 | `game.get_container_def_by_id` | `SSItemContainerDefinition` |
 | `game.get_container_by_id` | `SSItemContainer` |
 | `game.get_gacha_pack_by_id` | `SSGachaPack` |

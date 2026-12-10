@@ -31,6 +31,8 @@ Available game API only:
 - game.get_item_defs_by_ids(ids) -> SSItemDefinition[], err
 - game.get_item_defs_by_codes(codes) -> SSItemDefinition[], err
 - game.get_item_instance_by_id(id) -> SSInventoryItem, err
+- game.get_item_quantity_by_code(code) -> number, err (0 when the player owns none)
+- game.get_item_instances_by_code(code) -> SSInventoryItem[], err (empty list when the player owns none)
 - game.update_item_private_properties(item_id, version, props) -> err
 - game.get_container_def_by_id(id) -> SSItemContainerDefinition, err
 - game.get_container_by_id(id) -> SSItemContainer, err
