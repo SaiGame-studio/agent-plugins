@@ -34,6 +34,7 @@ Available game API only:
 - game.get_item_quantity_by_code(code) -> number, err (0 when the player owns none)
 - game.get_item_instances_by_code(code) -> SSInventoryItem[], err (empty list when the player owns none)
 - game.update_item_private_properties(item_id, version, props) -> err
+- game.set_item_level(item_id, version, level) -> err
 - game.get_container_def_by_id(id) -> SSItemContainerDefinition, err
 - game.get_container_by_id(id) -> SSItemContainer, err
 - game.get_gacha_pack_by_id(id) -> SSGachaPack, err
