@@ -95,7 +95,8 @@ Concrete fields for every table or list result are defined in `RETURN_SCHEMAS.md
 | `game.get_item_instance_by_id(id)` | `SSInventoryItem, err` | Fetches a player inventory item instance by UUID. |
 | `game.get_item_quantity_by_code(code)` | `number, err` | Total quantity the player owns of an item code, summed over all stacks. `0` when none; `err` when the code does not exist. |
 | `game.get_item_instances_by_code(code)` | `SSInventoryItem[], err` | All of the player's stacks of an item code, oldest first. Empty list when none; `err` when the code does not exist. |
-| `game.update_item_private_properties(item_id, version, props)` | `err` | Merges private properties. The `level` key is reserved. |
+| `game.update_item_private_properties(item_id, version, props)` | `err` | Merges private properties. A `level` key is stored as a plain property and does not change the item's built-in `level` field. |
+| `game.set_item_level(item_id, version, level)` | `err` | Sets the item's built-in `level` field (`level >= 1`) and increments its version. The player must own the item; a stale `version` returns a version conflict. |
 | `game.get_container_def_by_id(id)` | `SSItemContainerDefinition, err` | Fetches an item container definition by UUID. |
 | `game.get_container_by_id(id)` | `SSItemContainer, err` | Fetches a player container by UUID. |
 | `game.get_gacha_pack_by_id(id)` | `SSGachaPack, err` | Fetches a gacha pack definition by UUID. |

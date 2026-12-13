@@ -366,12 +366,19 @@ function SSGameAPI.get_item_quantity_by_code(code) end
 ---@return LuaError err
 function SSGameAPI.get_item_instances_by_code(code) end
 
----Merge private properties into an inventory item. The level key is reserved.
+---Merge private properties into an inventory item. A level key is a plain property; it does not change the item's built-in level field.
 ---@param item_id UUID
 ---@param version integer
 ---@param props LuaMap
 ---@return LuaError err
 function SSGameAPI.update_item_private_properties(item_id, version, props) end
+
+---Set the built-in level field of an inventory item the player owns. level must be >= 1; version must match the item's current version.
+---@param item_id UUID
+---@param version integer
+---@param level integer
+---@return LuaError err
+function SSGameAPI.set_item_level(item_id, version, level) end
 
 ---Fetch an item container definition by UUID.
 ---@param id UUID
