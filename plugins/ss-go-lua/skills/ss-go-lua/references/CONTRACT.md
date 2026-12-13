@@ -37,7 +37,7 @@ game.log("damage=" .. output.damage)
 | Global | Purpose |
 | --- | --- |
 | `payload` | Request payload converted from JSON to Lua tables. |
-| `ctx` | Server execution context with `player_id`, `game_id`, `studio_id`, `timestamp`, `script_version`, plus optional enriched data. |
+| `ctx` | Server execution context with `player_id`, `game_id`, `studio_id`, `timestamp`, `timestamp_ms`, `script_version`, plus optional enriched data. |
 | `output` | Result table collected by Go and returned in the run response. |
 | `game` | Server-authoritative helper API table. |
 | `print` | Alias for `game.log`. |
@@ -50,6 +50,7 @@ game.log("damage=" .. output.damage)
 | `ctx.game_id` | string (UUID) | Game the script belongs to. |
 | `ctx.studio_id` | string (UUID) | Studio that owns the game. |
 | `ctx.timestamp` | number | Unix epoch seconds at execution start. |
+| `ctx.timestamp_ms` | number | Unix epoch milliseconds at execution start (same instant as `ctx.timestamp`). |
 | `ctx.script_version` | number (integer) | Version number of the currently executing script definition. Use this to guard version-specific logic. |
 
 Additional keys (e.g. `ctx.packs`, `ctx.item_definitions`) may be present when the caller requested server-side data enrichment via `payload.context`.

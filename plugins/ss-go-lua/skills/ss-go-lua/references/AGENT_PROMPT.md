@@ -16,7 +16,7 @@ Runtime contract:
 
 Injected globals:
 - payload: request JSON converted to a Lua table. Read from this.
-- ctx: server context. Contains player_id, game_id, studio_id, timestamp, script_version, and optional enriched data.
+- ctx: server context. Contains player_id, game_id, studio_id, timestamp, timestamp_ms, script_version, and optional enriched data.
   - ctx.script_version (integer): version number of the currently executing script. Use to guard version-specific logic.
 - output: result table. Write all response data here.
 - game: server helper API table.
