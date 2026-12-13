@@ -299,7 +299,8 @@
 ---@field player_id UUID
 ---@field game_id UUID
 ---@field studio_id UUID
----@field timestamp number
+---@field timestamp number Unix epoch seconds at execution start.
+---@field timestamp_ms number Unix epoch milliseconds at execution start (same instant as timestamp).
 ---@field script_version number Integer version of the currently executing script definition.
 ---@field game SSGameDetail Full detail of the current game (always present when server wires gameRepo).
 ---@field [string] any
